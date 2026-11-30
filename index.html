@@ -3,109 +3,306 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Burger</title>
+    <link rel="icon" href="img/classic.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com/" />
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lora:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://necolas.github.io/normalize.css/8.0.1/normalize.css"
+    />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
+
   <body>
     <aside class="sidebar">
-      <div class="search"></div>
-      <search class="menu"></search>
+      <div class="search">
+        <button class="search" type="button" aria-label="Szukaj">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="11" cy="11" r="7" />
+            <line x1="16" y1="16" x2="21" y2="21" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="menu">
+        <button class="menu" type="button" aria-label="Menu">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <circle cx="7" cy="7" r="2.5" />
+            <circle cx="17" cy="7" r="2.5" />
+            <circle cx="7" cy="17" r="2.5" />
+            <circle cx="17" cy="17" r="2.5" />
+          </svg>
+        </button>
+      </div>
     </aside>
+
     <main>
       <header>
-        <nav></nav>
-        <div></div>
+        <nav>
+          <p>Home</p>
+          <p>Products</p>
+          <p>Recipes</p>
+          <p>About</p>
+        </nav>
+
+        <div>
+          <button>Log in</button>
+          <button>Sign up</button>
+        </div>
       </header>
+
       <section>
         <article class="classicburger">
           <div class="product1calories">
-            <span></span>
-            <span></span>
+            <span>● ● ●</span>
+            <span>472 kcal</span>
           </div>
+
           <img src="images/classic.svg" alt="classicburger" />
-          <h1></h1>
-          <div class="ingrediens1">
-            <span></span>
-            <span></span>
-            <span></span>
-            <span></span>
+
+          <h1>Classic Burger</h1>
+
+          <div class="ingredients1">
+            <span>Fat - 26 g</span>
+            <span>Saturates - 10 g</span>
+            <span>Sugars - 18 g</span>
+            <span>Salt - 1 g</span>
           </div>
-          <p></p>
+
+          <p>
+            The classic burger is an all-time BBQ favourite. Juicy beef patties
+            with crispy bacon, cheddar, onion, tomato and fresh lettuce, all
+            tucked into a toasted sesame bun.
+          </p>
+
           <div class="product1_footer">
-            <button></button>
-            <span></span>
-            <button></button>
+            <button>-</button>
+            <span>0</span>
+            <button>+</button>
           </div>
-          <strong></strong>
-          <button></button>
+
+          <strong>$16</strong>
+          <button type="button" "Add to cart">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#238756"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M3 3h2l2.4 11.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H6"
+              />
+              <circle cx="10" cy="20" r="1" />
+              <circle cx="18" cy="20" r="1" />
+            </svg>
+
+            Add to Cart
+          </button>
         </article>
 
         <div class="other_burger">
           <article class="doubleburger">
             <div class="product2calories">
-              <span></span>
-              <span></span>
+              <span>● ● ●</span>
+              <span>326 kcal</span>
             </div>
+
             <img src="images/double.svg" alt="doubleburger" />
-            <h2></h2>
-            <p></p>
+
+            <h2>Double Burger</h2>
+
+            <p>Two beef patties, double cheddar, tomato and crisp lettuce.</p>
+
             <div class="product2_footer">
-              <button></button>
-              <span></span>
-              <button></button>
+              <button>-</button>
+              <span>0</span>
+              <button>+</button>
             </div>
-            <strong></strong>
-            <button></button>
+
+            <strong>$18</strong>
+            <button type="button" aria-label="Add to cart">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#238756"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M3 3h2l2.4 11.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H6"
+                />
+                <circle cx="10" cy="20" r="1" />
+                <circle cx="18" cy="20" r="1" />
+              </svg>
+
+              Add to Cart
+            </button>
           </article>
 
           <article class="greenburger">
             <div class="product3calories">
-              <span></span>
-              <span></span>
+              <span>● ● ●</span>
+              <span>218 kcal</span>
             </div>
+
             <img src="images/green.svg" alt="greenburger" />
-            <h2></h2>
-            <p></p>
+
+            <h2>Green Burger</h2>
+
+            <p>Spinach bun, crispy chicken, fresh herbs and lemon mayo.</p>
+
             <div class="product3_footer">
-              <button></button>
-              <span></span>
-              <button></button>
+              <button>-</button>
+              <span>0</span>
+              <button>+</button>
             </div>
-            <strong></strong>
-            <button></button>
+
+            <strong>$20</strong>
+            <button type="button" aria-label="Add to cart">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#238756"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M3 3h2l2.4 11.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H6"
+                />
+                <circle cx="10" cy="20" r="1" />
+                <circle cx="18" cy="20" r="1" />
+              </svg>
+
+              Add to Cart
+            </button>
           </article>
 
           <article class="chiliburger">
-            <div class="product2calories">
-              <span></span>
-              <span></span>
+            <div class="product4calories">
+              <span>● ● ●</span>
+              <span>280 kcal</span>
             </div>
+
             <img src="images/chili.svg" alt="chiliburger" />
-            <h2></h2>
-            <p></p>
-            <div class="product2_footer">
-              <button></button>
-              <span></span>
-              <button></button>
+
+            <h2>Taj Chili Burger</h2>
+
+            <p>
+              Beetroot bun, spicy beef, pickled onion and mango chili sauce.
+            </p>
+
+            <div class="product4_footer">
+              <button>-</button>
+              <span>0</span>
+              <button>+</button>
             </div>
-            <strong></strong>
-            <button></button>
+
+            <strong>$22</strong>
+            <button type="button" aria-label="Add to cart">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#238756"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M3 3h2l2.4 11.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H6"
+                />
+                <circle cx="10" cy="20" r="1" />
+                <circle cx="18" cy="20" r="1" />
+              </svg>
+
+              Add to Cart
+            </button>
           </article>
 
           <article class="healthyburger">
-            <div class="product2calories">
-              <span></span>
-              <span></span>
+            <div class="product5calories">
+              <span>● ● ●</span>
+              <span>312 kcal</span>
             </div>
+
             <img src="images/healthy.svg" alt="healthyburger" />
-            <h2></h2>
-            <p></p>
-            <div class="product2_footer">
-              <button></button>
-              <span></span>
-              <button></button>
+
+            <h2>Healthy Burger</h2>
+
+            <p>Grilled chicken, avocado sauce, tomato and baby spinach.</p>
+
+            <div class="product5_footer">
+              <button>-</button>
+              <span>0</span>
+              <button>+</button>
             </div>
-            <strong></strong>
-            <button></button>
+
+            <strong>$14</strong>
+            <button type="button" aria-label="Add to cart">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#238756"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M3 3h2l2.4 11.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H6"
+                />
+                <circle cx="10" cy="20" r="1" />
+                <circle cx="18" cy="20" r="1" />
+              </svg>
+
+              Add to Cart
+            </button>
           </article>
         </div>
       </section>
