@@ -1,0 +1,25 @@
+:root {
+  --text: #1a1a1a;
+  --description: #5e5e5e;
+  --muted: #6b6b6b;
+  --green: #15803d;
+  --green-dark: #166534;
+  --orange: #c2410c;
+  --orange-light: #fdece7;
+  --orange-text: #b4381a;
+  --cart: #e3f1e7;
+  --card: #f6f6f6;
+  --border: #e8e8e8;
+  --counter: #f2f2f2;
+  --counter-small: #e9e9e9;
+  --dot: #e8603c;
+  --dot-muted: #d4d4d4;
+  --heading-font: "Gelasio", Georgia, serif;
+  --text-font: "Inter", Arial, sans-serif;
+  --large-radius: 32px;
+  --small-radius: 28px;
+  --button-radius: 14px;
+  --chip-radius: 10px;
+  --sidebar-width: 96px;
+  --card-gap: 20px;
+}

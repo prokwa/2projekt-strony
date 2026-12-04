@@ -4,11 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Burger</title>
-    <link rel="icon" href="img/classic.svg" />
+    <link rel="icon" href="images/classic.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com/" />
     <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lora:wght@600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Gelasio:wght@600;700&family=Inter:wght@400;600&display=swap"
       rel="stylesheet"
     />
     <link
@@ -60,37 +60,37 @@
       </div>
     </aside>
 
-    <main>
+    <main id="home">
       <header>
         <nav>
-          <p>Home</p>
-          <p>Products</p>
-          <p>Recipes</p>
-          <p>About</p>
+          <a href="#">Home</a>
+          <a href="#">Products</a>
+          <a href="#">Recipes</a>
+          <a href="#">About</a>
         </nav>
 
         <div>
-          <button>Log in</button>
-          <button>Sign up</button>
+          <button id="login">Log in</button>
+          <button id="signup">Sign up</button>
         </div>
       </header>
 
-      <section>
+      <section id="products">
         <article class="classicburger">
           <div class="product1calories">
-            <span>● ● ●</span>
-            <span>472 kcal</span>
+            <span>● ● ● ●</span>
+            <span><strong>472</strong> kcal</span>
           </div>
 
-          <img src="images/classic.svg" alt="classicburger" />
+          <img src="images/classic.svg" alt="Classic Burger" />
 
           <h1>Classic Burger</h1>
 
           <div class="ingredients1">
-            <span>Fat - 26 g</span>
-            <span>Saturates - 10 g</span>
-            <span>Sugars - 18 g</span>
-            <span>Salt - 1 g</span>
+            <span>Fat - <strong>26 g</strong></span>
+            <span>Saturates - <strong>10 g</strong></span>
+            <span>Sugars - <strong>18 g</strong></span>
+            <span>Salt - <strong>1 g</strong></span>
           </div>
 
           <p>
@@ -106,7 +106,7 @@
           </div>
 
           <strong>$16</strong>
-          <button type="button" "Add to cart">
+          <button type="button" aria-label="Add Classic Burger to cart">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="20"
@@ -125,19 +125,18 @@
               <circle cx="10" cy="20" r="1" />
               <circle cx="18" cy="20" r="1" />
             </svg>
-
-            Add to Cart
+            <span>Add to Cart</span>
           </button>
         </article>
 
         <div class="other_burger">
           <article class="doubleburger">
             <div class="product2calories">
-              <span>● ● ●</span>
-              <span>326 kcal</span>
+              <span>● ● ● ●</span>
+              <span><strong>326</strong> kcal</span>
             </div>
 
-            <img src="images/double.svg" alt="doubleburger" />
+            <img src="images/double.svg" alt="Double Burger" />
 
             <h2>Double Burger</h2>
 
@@ -150,7 +149,7 @@
             </div>
 
             <strong>$18</strong>
-            <button type="button" aria-label="Add to cart">
+            <button type="button" aria-label="Add Double Burger to cart">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="20"
@@ -169,18 +168,17 @@
                 <circle cx="10" cy="20" r="1" />
                 <circle cx="18" cy="20" r="1" />
               </svg>
-
               Add to Cart
             </button>
           </article>
 
           <article class="greenburger">
             <div class="product3calories">
-              <span>● ● ●</span>
-              <span>218 kcal</span>
+              <span>● ● ● ●</span>
+              <span><strong>218</strong> kcal</span>
             </div>
 
-            <img src="images/green.svg" alt="greenburger" />
+            <img src="images/green.svg" alt="Green Burger" />
 
             <h2>Green Burger</h2>
 
@@ -193,7 +191,7 @@
             </div>
 
             <strong>$20</strong>
-            <button type="button" aria-label="Add to cart">
+            <button type="button" aria-label="Add Green Burger to cart">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="20"
@@ -212,18 +210,17 @@
                 <circle cx="10" cy="20" r="1" />
                 <circle cx="18" cy="20" r="1" />
               </svg>
-
               Add to Cart
             </button>
           </article>
 
           <article class="chiliburger">
             <div class="product4calories">
-              <span>● ● ●</span>
-              <span>280 kcal</span>
+              <span>● ● ● ●</span>
+              <span><strong>280</strong> kcal</span>
             </div>
 
-            <img src="images/chili.svg" alt="chiliburger" />
+            <img src="images/chili.svg" alt="Taj Chili Burger" />
 
             <h2>Taj Chili Burger</h2>
 
@@ -238,7 +235,7 @@
             </div>
 
             <strong>$22</strong>
-            <button type="button" aria-label="Add to cart">
+            <button type="button" aria-label="Add Taj Chili Burger to cart">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="20"
@@ -257,18 +254,17 @@
                 <circle cx="10" cy="20" r="1" />
                 <circle cx="18" cy="20" r="1" />
               </svg>
-
               Add to Cart
             </button>
           </article>
 
           <article class="healthyburger">
             <div class="product5calories">
-              <span>● ● ●</span>
-              <span>312 kcal</span>
+              <span>● ● ● ●</span>
+              <span><strong>312</strong> kcal</span>
             </div>
 
-            <img src="images/healthy.svg" alt="healthyburger" />
+            <img src="images/healthy.svg" alt="Healthy Burger" />
 
             <h2>Healthy Burger</h2>
 
@@ -281,7 +277,7 @@
             </div>
 
             <strong>$14</strong>
-            <button type="button" aria-label="Add to cart">
+            <button type="button" aria-label="Add Healthy Burger to cart">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="20"
@@ -300,7 +296,6 @@
                 <circle cx="10" cy="20" r="1" />
                 <circle cx="18" cy="20" r="1" />
               </svg>
-
               Add to Cart
             </button>
           </article>

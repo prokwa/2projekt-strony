@@ -1,22 +1,20 @@
-reset.css
-100%
-/* Uniwersalny reset dla elementów, aby padding i border nie wpływały na całkowity rozmiar elementu */
+/* Uniwersalny reset: padding i border nie zwiększają rozmiaru elementu */
 * {
   box-sizing: border-box;
 }
 
-/* Ustawienie wysokości elementu html na 100% */
+/* Ustawienie wysokości strony */
 html {
   height: 100%;
 }
 
-/* Resetowanie marginesów zewnętrznych dla elementu body oraz ustawienie minimalnej wysokości na 100% */
+/* Usunięcie domyślnego marginesu i ustawienie minimalnej wysokości */
 body {
   margin: 0;
   min-height: 100%;
 }
 
-/* Resetowanie marginesów zewnętrznych dla wszystkich nagłówków i ustawienie wysokości linii na 'normal' */
+/* Reset nagłówków */
 h1,
 h2,
 h3,
@@ -27,34 +25,34 @@ h6 {
   line-height: normal;
 }
 
-/* Resetowanie marginesów zewnętrznych dla paragrafów */
+/* Reset akapitów */
 p {
   margin: 0;
 }
 
-/* Usunięcie podkreślenia dla linków i dziedziczenie koloru od elementu rodzica */
+/* Reset linków */
 a {
-  text-decoration: none;
   color: inherit;
+  text-decoration: none;
 }
 
-/* Resetowanie stylów list (zarówno kropkowanych, jak i numerowanych) oraz marginesów zewnętrznych i wewnętrznych */
+/* Reset list */
 ul,
 ol {
-  list-style-type: none;
   margin: 0;
   padding: 0;
+  list-style: none;
 }
 
-/* Ustawienie maksymalnej szerokości obrazków na 100% szerokości elementu rodzica */
+/* Obrazki nie wyjdą poza szerokość rodzica */
 img {
   max-width: 100%;
   height: auto;
 }
 
+/* Dziedziczenie czcionki i koloru dla pól formularza */
 button,
 input {
   color: inherit;
   font-family: inherit;
 }
-Wyświetlam reset.css.

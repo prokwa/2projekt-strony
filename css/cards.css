@@ -1,0 +1,252 @@
+header nav a {
+  font-family: var(--heading-font);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+header nav a:nth-child(2) {
+  position: relative;
+  display: inline-block;
+  color: #15803d;
+}
+
+header nav a:nth-child(2)::before {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #15803d;
+  content: "";
+  transform: translateX(-50%);
+}
+
+.classicburger {
+  padding: 56px 24px 40px;
+  border: 1px solid var(--border);
+  border-radius: 32px;
+  background: #fff;
+  align-content: flex-start;
+}
+
+.classicburger > img {
+  max-width: 400px;
+  height: 280px;
+}
+
+.classicburger > h1 {
+  font-size: 44px;
+  text-align: left;
+}
+
+.ingredients1 {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.ingredients1 > span {
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font: 13px var(--text-font);
+}
+
+.ingredients1 strong {
+  font-weight: 700;
+}
+
+.classicburger > p {
+  width: 28rem;
+  max-width: 100%;
+  color: var(--description);
+  text-align: left;
+}
+
+.classicburger > .product1_footer {
+  position: absolute;
+  bottom: 112px;
+  left: 24px;
+  display: flex;
+  width: 140px;
+  height: 44px;
+  align-items: center;
+  justify-content: space-around;
+  margin: 0;
+  padding: 0 8px;
+  background: var(--counter);
+}
+
+.classicburger > strong {
+  position: absolute;
+  right: 192px;
+  bottom: 112px;
+  font-size: 30px;
+}
+
+.classicburger > button:last-child {
+  position: absolute;
+  right: 24px;
+  bottom: 112px;
+}
+
+.other_burger > article {
+  padding: 48px 14px 14px;
+  border-radius: 28px;
+  background: var(--card);
+}
+
+.other_burger > article > img {
+  max-width: 170px;
+  height: 96px;
+}
+
+.other_burger > article > h2 {
+  font-size: 22px;
+  text-align: center;
+}
+
+.other_burger > article > p {
+  color: var(--muted);
+}
+
+.product2_footer,
+.product3_footer,
+.product4_footer,
+.product5_footer {
+  background: var(--counter-small);
+}
+
+.other_burger > article > button:last-child {
+  width: 36px;
+  min-height: 36px;
+  padding: 0;
+  font-size: 0;
+}
+
+.classicburger,
+.other_burger > article {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: var(--text);
+}
+
+main article > div:first-child {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  left: 14px;
+  display: flex;
+  justify-content: space-between;
+}
+
+main article > div:first-child span:first-child {
+  color: var(--dot-muted);
+  font-size: 13px;
+}
+
+main article > div:first-child span:first-child::first-letter {
+  color: var(--dot);
+}
+
+main article > div[class$="calories"] > span:last-child {
+  display: flex;
+  width: 64px;
+  height: 64px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 5px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: var(--muted);
+  background: #fff;
+  font: 400 11px var(--text-font);
+  line-height: 1.1;
+  text-align: center;
+}
+
+main article > div[class$="calories"] strong {
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+main article > img {
+  width: 100%;
+  margin: 0 auto;
+  object-fit: contain;
+  object-position: center;
+}
+
+.classicburger > h1,
+.other_burger > article > h2 {
+  width: 100%;
+  color: var(--text);
+  font-family: var(--heading-font);
+  font-weight: 600;
+}
+
+main article > p {
+  font: 15px/1.7 var(--heading-font);
+  text-align: center;
+}
+
+main article > div[class$="_footer"] {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 12px;
+  font-family: var(--text-font);
+}
+
+main article > div[class$="_footer"] button {
+  border: 0;
+  color: var(--green-dark);
+  background: transparent;
+  font-size: 14px;
+}
+
+main article > strong {
+  align-self: center;
+  color: var(--text);
+  font: 700 22px var(--text-font);
+}
+
+.classicburger > strong {
+  font-size: 30px;
+}
+
+main article > button:last-child {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 14px;
+  color: var(--green-dark);
+  background: var(--cart);
+  font: 600 14px var(--text-font);
+}
+
+main article > button:last-child svg {
+  width: 20px;
+  height: 20px;
+}
+
+.other_burger > article > div[class$="_footer"] {
+  margin-right: auto;
+}
+
+.classicburger > button:last-child span {
+  padding: 4px 0 4px 12px;
+  border-left: 1px solid #b9d7c0;
+}
